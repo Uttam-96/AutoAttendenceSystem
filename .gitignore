@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.spec
+
+# Environment variables
+*.env
+
+# Logs
+*.log
+
+# Binaries
+*.dll
+*.so
+*.dylib
+*.exe
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+emails.json
+attendance.xlsx
+known_faces/
